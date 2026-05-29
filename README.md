@@ -537,7 +537,3 @@ python test_inference.py  # Smoke test the live endpoint
 
 All customer PII (names, contact info, financial details) stored in RDS is encrypted at rest (AES-256) and in transit (TLS 1.3). ML models are trained on anonymized property and market data only — no PII enters the feature pipeline. IAM role-based access controls enforce least-privilege access across all services.
 
----
-
-*Built and maintained by [Your Name] · Data Engineer / Analyst · Los Angeles, CA*
-*For professional inquiries: [your-email] · [linkedin-url]*
